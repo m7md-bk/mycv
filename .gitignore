@@ -1,0 +1,43 @@
+```
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+.next/
+dist/
+build/
+out/
+
+# Environment variables
+.env.local
+.env.production
+.env.development
+.env.*
+
+# Cache directories
+.cache/
+.nyc_output/
+coverage/
+.nyc-output/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Prisma
+prisma/migrations/
+prisma/schema.db
+
+# TypeScript
+*.tsbuildinfo
+```
